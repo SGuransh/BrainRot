@@ -24,7 +24,7 @@ def main():
     # Example 1: Simple question
     print("Example 1: Simple Question")
     print("-" * 50)
-    response = chain.invoke({"input": "What is LangChain?"})
+    response = chain.invoke({"input": "Make a very intersting horror story that keeps the people on the edge of their seats. Vet captivating and thrilling. Keep it for 2 minutes narration time."})
     print(f"Response: {response}\n")
     
     # Example 2: Interactive mode
